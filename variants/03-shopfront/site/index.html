@@ -1,0 +1,239 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>F&amp;B Facilities Sdn Bhd · Commercial kitchens, Kuala Lumpur, since 1991</title>
+<meta name="description" content="Design and planning, foodservice equipment, commercial refrigeration and stainless steel fabrication for restaurants, hotels, cafes and food courts. Showroom in Cheras, Kuala Lumpur.">
+<meta property="og:title" content="F&amp;B Facilities Sdn Bhd">
+<meta property="og:description" content="Commercial kitchens and stainless steel fabrication, Kuala Lumpur, since 1991. Visit the Cheras showroom.">
+<link rel="icon" href="assets/logo-mark.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anybody:wdth,wght@50..150,700..900&family=Archivo:wdth,wght@62..125,300..900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/rest.css">
+<script src="js/gl-guard.js"></script>
+<meta property="og:image" content="https://fnb-facilities-website.vercel.app/variants/03-shopfront/site/assets/og.jpg">
+</head>
+<body data-page="home">
+<header class="fascia" id="top">
+  <a class="brand" href="#top" aria-label="F&amp;B Facilities, back to top">
+    <img src="assets/logo-mark-white.png" alt="" width="22" height="24">
+    <span>F&amp;B Facilities <em>Sdn Bhd</em></span>
+  </a>
+  <nav class="nav" aria-label="Main">
+    <a href="#showroom">Showroom</a>
+    <a href="#services">Services</a>
+    <a href="#outlets">Projects</a>
+    <a href="equipment.html">Equipment</a>
+    <a href="#contact">Enquire<span class="enq-count" data-enq-count hidden>0</span></a>
+  </nav>
+  <a class="enq-link" href="#contact">Enquire<span class="enq-count" data-enq-count hidden>0</span></a>
+  <a class="call" href="tel:+60391738200"><span class="dot" aria-hidden="true"></span><span class="call-long">Call 03-9173 8200</span><span class="call-short">Call</span></a>
+</header>
+
+<!-- the thread: one pane of the showroom's glass, carried down the page -->
+<div class="pane" aria-hidden="true">
+  <div class="pane-pics"><img class="pa" alt=""><img class="pb" alt=""></div>
+  <div class="pane-strip"></div>
+  <div class="pane-sheen"></div>
+  <p class="pane-vinyl"><span class="pv-k"></span><span class="pv-t"></span></p>
+  <ul class="pane-stickers"></ul>
+</div>
+
+<main>
+  <section class="hero" id="front" aria-label="The F&amp;B Facilities showroom in Cheras">
+    <div class="stage">
+      <h1 class="sr">F&amp;B Facilities Sdn Bhd: design and planning, foodservice equipment, commercial refrigeration and stainless steel fabrication. Showroom in Cheras, Kuala Lumpur, since 1991.</h1>
+      <div class="still" aria-hidden="true">
+        <img src="assets/showroom-kitchen-line.jpg" alt="">
+        <p class="still-name">F&amp;B FACILITIES</p>
+      </div>
+      <canvas id="shopfront" aria-hidden="true"></canvas>
+      <p class="cue" aria-hidden="true"><span>Showroom · Cheras, KL</span><span class="walk">Scroll to walk in</span></p>
+      <div class="inside">
+        <p class="inside-k">Inside the showroom</p>
+        <p class="inside-t">Imported and local foodservice equipment, on the floor in Cheras.</p>
+        <p class="inside-a">No 49, Jalan 12/118B, Desa Tun Razak, 56000 Kuala Lumpur</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 01 showroom: brand wall + pane, then picks from the floor -->
+  <section class="s-show" id="showroom">
+    <div class="show-head">
+      <p class="kick">01 · The showroom</p>
+      <h2 class="big">World brands,<br>on the floor.</h2>
+    </div>
+    <div class="picks">
+      <div class="picks-head">
+        <p class="kick">On the floor</p>
+        <p class="picks-lede">A few from the showroom. Tap one to stick it on the glass for your enquiry.</p>
+        <a class="textlink" href="equipment.html">All equipment</a>
+      </div>
+      <div class="picks-track" data-picks></div>
+    </div>
+    <div class="show-grid">
+      <div class="brandwall" aria-label="Brands in our company profile">
+        <p class="bw-intro">Supply and installation of imported and local foodservice equipment. The brands in our company profile:</p>
+        <ul class="bw-list" data-brands></ul>
+        <p class="note">Brand list from the company profile. [client to confirm which are still represented]</p>
+      </div>
+      <div class="station st-r" data-st data-img="assets/img/showroom-ovens-brand-wall.webp" data-k="Showroom" data-t="Cheras · KL"></div>
+    </div>
+  </section>
+
+  <!-- 02 services: numbered index, the pane holds each service's picture -->
+  <section class="s-serv" id="services">
+    <div class="serv-grid">
+      <div class="serv-list">
+        <p class="kick">02 · One-stop solution</p>
+        <h2 class="big dark">From the drawing<br>to the service call.</h2>
+        <ol class="rows" data-services></ol>
+      </div>
+      <div class="serv-side"><div class="station st-sticky" data-st data-mode="services" data-img="assets/img/design-dept-cad.webp" data-k="01" data-t="Design and planning"></div></div>
+    </div>
+  </section>
+
+  <!-- 03 project flow: pinned, six steps pass through the pane -->
+  <section class="s-flow" id="flow">
+    <div class="flow-stage">
+      <div class="flow-head">
+        <p class="kick">03 · How a project runs</p>
+        <h2 class="mid">Six steps, one team.</h2>
+      </div>
+      <div class="station st-flow" data-st data-mode="flow" data-k="Step" data-t=""></div>
+      <ol class="flow-steps" data-flow></ol>
+    </div>
+  </section>
+
+  <!-- 04 factory and group: curved glass station left, the circle right -->
+  <section class="s-group" id="group">
+    <div class="group-grid">
+      <div class="station st-curve" data-st data-mode="curve" data-img="assets/img/glass-factory-curved-display.webp" data-k="Our circle" data-t="Curved glass"></div>
+      <div class="group-text">
+        <p class="kick">04 · Made by our own circle</p>
+        <h2 class="mid">Stainless, glass and freight, in the group.</h2>
+        <div class="circle">
+          <article class="co">
+            <p class="co-n">AR Manufacturing Sdn Bhd</p>
+            <p class="co-d">Stainless equipment and refrigeration fabrication.</p>
+            <figure class="co-pic"><img src="assets/img/factory-fabrication-2.webp" alt="Workers at stainless benches in the AR Manufacturing factory" loading="lazy" width="1280" height="820"></figure>
+          </article>
+          <article class="co">
+            <p class="co-n">G.P. Techno Glass Sdn Bhd</p>
+            <p class="co-d">Specialty glass: curved and designer glass for merchandising showcases.</p>
+            <figure class="co-pic"><img src="assets/img/glass-types-of-curves-chart.webp" alt="The glass factory's chart of curve types" loading="lazy" width="1281" height="857"></figure>
+          </article>
+          <article class="co">
+            <p class="co-n">Prominent Freight Sdn Bhd</p>
+            <p class="co-d">Freight forwarding service.</p>
+          </article>
+        </div>
+        <p class="note">[client to confirm the group is unchanged]</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 05 outlets: a drifting collage of shopfronts they fitted; the pane lands on one -->
+  <section class="s-out" id="outlets">
+    <div class="out-head">
+      <p class="kick">05 · Outlets we fitted out</p>
+      <h2 class="big">Cafes, QSR counters,<br>food courts, hotels.</h2>
+      <p class="out-lede">Airport concession kiosks, quick serve restaurants, cafes, concept outlets, institutional set-ups and food courts.</p>
+    </div>
+    <div class="collage">
+      <div class="col c1">
+        <figure><img src="assets/img/satay-club.webp" alt="Satay Club outlet" loading="lazy" width="1400" height="1050"><figcaption>Satay Club</figcaption></figure>
+        <figure><img src="assets/img/the-olive-tree.webp" alt="The Olive Tree storefront" loading="lazy" width="1400" height="1050"><figcaption>The Olive Tree</figcaption></figure>
+        <figure><img src="assets/img/klia-food-garden.webp" alt="KLIA Food Garden" loading="lazy" width="640" height="480"><figcaption>KLIA Food Garden</figcaption></figure>
+      </div>
+      <div class="col c2">
+        <figure><img src="assets/img/fauchon-paris.webp" alt="Fauchon Paris outlet" loading="lazy" width="1400" height="1050"><figcaption>Fauchon Paris</figcaption></figure>
+        <figure><img src="assets/img/berjaya-times-square-foodcourt.webp" alt="Berjaya Times Square food court" loading="lazy" width="1400" height="1050"><figcaption>Berjaya Times Square food court</figcaption></figure>
+        <figure><img src="assets/img/the-coffee-bean.webp" alt="The Coffee Bean outlet" loading="lazy" width="1400" height="1050"><figcaption>The Coffee Bean</figcaption></figure>
+      </div>
+      <div class="col c3">
+        <div class="station st-cell" data-st data-img="assets/img/papparich.webp" data-k="Fitted out" data-t="PappaRich"></div>
+        <figure><img src="assets/img/coffee-to-go.webp" alt="Coffee to Go counter" loading="lazy" width="1400" height="1050"><figcaption>Coffee to Go</figcaption></figure>
+        <figure><img src="assets/img/kenny-rogers-roasters.webp" alt="Kenny Rogers Roasters outlet" loading="lazy" width="1400" height="1050"><figcaption>Kenny Rogers Roasters</figcaption></figure>
+        <figure><img src="assets/img/ikea-restaurant.webp" alt="IKEA Restaurant and Cafe" loading="lazy" width="1357" height="1016"><figcaption>IKEA Restaurant &amp; Café</figcaption></figure>
+      </div>
+    </div>
+    <div class="out-facts">
+      <p class="fact"><span class="fact-n">65</span><span class="fact-t">military cookhouses throughout Malaysia, designed and built by our project team</span></p>
+      <p class="fact fact-list"><span class="fact-t">Hotel kitchens for</span><span class="fact-l">Hilton Group · Grand Continental · Holiday Villa · Hyatt · Impiana KLCC · Traders Hotel · Premiere Hotel · Equatorial Hotel</span></p>
+      <p class="note">Outlet photos from our 2014 site gallery. [client to confirm all are our projects and may be named]</p>
+    </div>
+  </section>
+
+  <!-- 06 people and community: rows, the pane on the right -->
+  <section class="s-people" id="people">
+    <div class="people-grid">
+      <div class="people-list">
+        <p class="kick">06 · The people</p>
+        <h2 class="mid">Decades in hotel, QSR and institutional kitchens.</h2>
+        <ul class="prow">
+          <li><p class="pn">Rick Chee</p><p class="pr">Managing Director</p><p class="pd">International hospitality management. Consultation, design and planning, and supply of foodservice equipment; a founding member of the Chefs Association of Malaysia.</p></li>
+          <li><p class="pn">Vincent Soon</p><p class="pr">Director of Marketing</p><p class="pd">Quick serve restaurant chains: systems, operations, training and franchising. Accredited food handling and hygiene trainer.</p></li>
+          <li><p class="pn">Johnny Teng</p><p class="pr">Project Manager</p><p class="pd">Over 30 years of hotel and resort kitchens, 65 military cookhouses and HACCP central kitchens in the Klang Valley.</p></li>
+          <li><p class="pn">Yong Wei Tim</p><p class="pr">Kitchen layout, M&amp;E and shop drawings</p><p class="pd">Hotel projects and the refurbishment of existing hotel and restaurant kitchens.</p></li>
+        </ul>
+        <p class="note">[client to confirm current team]</p>
+        <div class="give">
+          <p class="kick">Giving back</p>
+          <p class="give-t">Seminars for hospitality students, a training programme for 53 school canteen operators, Culinaire Malaysia 1999–2013, and the Food Aid Foundation founded by our MD.</p>
+        </div>
+      </div>
+      <div class="people-side"><div class="station st-r2" data-st data-img="assets/img/culinaire-malaysia-hall.webp" data-k="Community" data-t="Culinaire Malaysia"></div></div>
+    </div>
+  </section>
+
+  <!-- 07 contact: the pane comes back as the front door, carrying what you picked -->
+  <section class="s-contact" id="contact">
+    <div class="contact-grid">
+      <div class="station st-door" data-st data-mode="door" data-img="assets/img/showroom-kitchen-line.webp" data-k="No. 49" data-t="Jalan 12/118B · Desa Tun Razak"></div>
+      <div class="contact-form">
+        <p class="kick">07 · Enquire</p>
+        <h2 class="mid">Tell us about the kitchen.</h2>
+        <form class="enq" data-enq novalidate>
+          <div class="picked" data-picked><p class="picked-empty">Nothing on the glass yet. Pick equipment or services above, or just write below.</p></div>
+          <fieldset class="chips"><legend>Your outlet</legend><div data-chips="outlet"></div></fieldset>
+          <fieldset class="chips"><legend>What you need</legend><div data-chips="need"></div></fieldset>
+          <div class="fields">
+            <label><span>Name</span><input name="name" autocomplete="name" required></label>
+            <label><span>Company</span><input name="company" autocomplete="organization"></label>
+            <label><span>Phone</span><input name="phone" type="tel" autocomplete="tel" inputmode="tel"></label>
+            <label><span>Email</span><input name="email" type="email" autocomplete="email"></label>
+            <label class="wide"><span>Message</span><textarea name="message" rows="3"></textarea></label>
+          </div>
+          <p class="form-err" data-err hidden>Please add your name, and a phone number or email.</p>
+          <div class="send">
+            <button type="submit" class="btn">Write the email</button>
+            <a class="btn ghost" href="tel:+60391738200">Or call 03-9173 8200</a>
+          </div>
+          <p class="send-note">Opens your email app with everything filled in, addressed to info@fnb-facilities.com.</p>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <p class="foot-name" aria-hidden="true">F&amp;B FACILITIES</p>
+  <div class="foot-cols">
+    <div><p class="kick">Office &amp; showroom</p><p>No 49, Jalan 12/118B, Desa Tun Razak,<br>Cheras, 56000 Kuala Lumpur</p><a class="textlink" href="https://www.google.com/maps/search/?api=1&amp;query=F%26B+Facilities+Sdn+Bhd+Desa+Tun+Razak+Cheras" target="_blank" rel="noopener">Open in Maps</a></div>
+    <div><p class="kick">Talk to us</p><p><a href="tel:+60391738200">Tel 03-9173 8200</a><br>Fax 03-9173 8100<br><a href="mailto:info@fnb-facilities.com">info@fnb-facilities.com</a></p></div>
+    <div><p class="kick">Hours</p><p>Closes 6 pm on weekdays.<br>Full hours [client to confirm]</p></div>
+    <div><p class="kick">Pages</p><p><a href="#showroom">Showroom</a><br><a href="#services">Services</a><br><a href="equipment.html">Equipment</a><br><a href="#contact">Enquire</a></p></div>
+  </div>
+  <p class="foot-legal">F&amp;B Facilities Sdn Bhd · Company No. 199101016302 (226614-U) [client to confirm] · Since 1991</p>
+</footer>
+
+<script src="js/vendor/lenis.min.js"></script>
+<script src="js/shopfront.js"></script>
+<script src="js/enquiry.js"></script>
+<script src="js/rest.js"></script>
+</body>
+</html>
