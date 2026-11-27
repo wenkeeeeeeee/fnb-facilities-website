@@ -11,4 +11,4 @@
 
 **Run locally:** `python serve.py . 8080` (or any static server with byte-range support) in this folder, then open http://127.0.0.1:8080/ for the hub page.
 
-Static HTML, CSS and vanilla JS: no build step. `content/` holds the client data, `variants/_shared/` the shared pieces, `docs/` the brief.
+Static HTML, CSS and vanilla JS: no build step. Each variant is self-contained in its `site/` folder.
