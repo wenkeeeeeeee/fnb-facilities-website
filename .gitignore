@@ -1,0 +1,8 @@
+﻿docs/
+content/
+variants/_shared/
+.vercel
+.env*
+
+.vercel
+.env*
